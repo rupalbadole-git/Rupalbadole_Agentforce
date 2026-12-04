@@ -1,0 +1,157 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember001" },
+      "Name": "Member 001",
+      "Customer_Email__c": "member001@example.com",
+      "Membership_Level__c": "Bronze",
+      "Points_Balance__c": 125,
+      "Join_Date__c": "2024-01-15",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember002" },
+      "Name": "Member 002",
+      "Customer_Email__c": "member002@example.com",
+      "Membership_Level__c": "Silver",
+      "Points_Balance__c": 840,
+      "Join_Date__c": "2023-11-02",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember003" },
+      "Name": "Member 003",
+      "Customer_Email__c": "member003@example.com",
+      "Membership_Level__c": "Gold",
+      "Points_Balance__c": 3250,
+      "Join_Date__c": "2022-06-18",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember004" },
+      "Name": "Member 004",
+      "Customer_Email__c": "member004@example.com",
+      "Membership_Level__c": "Platinum",
+      "Points_Balance__c": 12450,
+      "Join_Date__c": "2021-03-09",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember005" },
+      "Name": "Member 005",
+      "Customer_Email__c": "member005@example.com",
+      "Membership_Level__c": "Bronze",
+      "Points_Balance__c": 0,
+      "Join_Date__c": "2026-02-22",
+      "Member_Status__c": "Inactive"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember006" },
+      "Name": "Member 006",
+      "Customer_Email__c": "member006@example.com",
+      "Membership_Level__c": "Silver",
+      "Points_Balance__c": 1560,
+      "Join_Date__c": "2024-07-30",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember007" },
+      "Name": "Member 007",
+      "Customer_Email__c": "member007@example.com",
+      "Membership_Level__c": "Gold",
+      "Points_Balance__c": 4875,
+      "Join_Date__c": "2022-12-12",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember008" },
+      "Name": "Member 008",
+      "Customer_Email__c": "member008@example.com",
+      "Membership_Level__c": "Bronze",
+      "Points_Balance__c": 240,
+      "Join_Date__c": "2025-05-05",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember009" },
+      "Name": "Member 009",
+      "Customer_Email__c": "member009@example.com",
+      "Membership_Level__c": "Platinum",
+      "Points_Balance__c": 18900,
+      "Join_Date__c": "2020-09-21",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember010" },
+      "Name": "Member 010",
+      "Customer_Email__c": "member010@example.com",
+      "Membership_Level__c": "Silver",
+      "Points_Balance__c": 920,
+      "Join_Date__c": "2025-01-11",
+      "Member_Status__c": "Suspended"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember011" },
+      "Name": "Member 011",
+      "Customer_Email__c": "member011@example.com",
+      "Membership_Level__c": "Gold",
+      "Points_Balance__c": 6720,
+      "Join_Date__c": "2021-08-14",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember012" },
+      "Name": "Member 012",
+      "Customer_Email__c": "member012@example.com",
+      "Membership_Level__c": "Bronze",
+      "Points_Balance__c": 75,
+      "Join_Date__c": "2026-08-19",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember013" },
+      "Name": "Member 013",
+      "Customer_Email__c": "member013@example.com",
+      "Membership_Level__c": "Platinum",
+      "Points_Balance__c": 23500,
+      "Join_Date__c": "2019-04-03",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember014" },
+      "Name": "Member 014",
+      "Customer_Email__c": "member014@example.com",
+      "Membership_Level__c": "Silver",
+      "Points_Balance__c": 1130,
+      "Join_Date__c": "2024-10-28",
+      "Member_Status__c": "Inactive"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember015" },
+      "Name": "Member 015",
+      "Customer_Email__c": "member015@example.com",
+      "Membership_Level__c": "Gold",
+      "Points_Balance__c": 5440,
+      "Join_Date__c": "2023-02-07",
+      "Member_Status__c": "Active"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember016" },
+      "Name": "Member 016",
+      "Customer_Email__c": "member016@example.com",
+      "Membership_Level__c": "Bronze",
+      "Points_Balance__c": 390,
+      "Join_Date__c": "2025-09-16",
+      "Member_Status__c": "Suspended"
+    },
+    {
+      "attributes": { "type": "Loyalty_Member__c", "referenceId": "LoyaltyMember017" },
+      "Name": "Member 017",
+      "Customer_Email__c": "member017@example.com",
+      "Membership_Level__c": "Platinum",
+      "Points_Balance__c": 15880,
+      "Join_Date__c": "2020-12-01",
+      "Member_Status__c": "Active"
+    }
+  ]
+}

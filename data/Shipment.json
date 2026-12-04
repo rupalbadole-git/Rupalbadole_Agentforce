@@ -1,0 +1,140 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment001" },
+      "Name": "Shipment 001",
+      "Tracking_Number__c": "1Z8492A001",
+      "Carrier__c": "UPS",
+      "Shipment_Date__c": "2026-11-01",
+      "Delivery_Date__c": "2026-11-04",
+      "Shipment_Status__c": "Delivered"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment002" },
+      "Name": "Shipment 002",
+      "Tracking_Number__c": "FDX7264002",
+      "Carrier__c": "FedEx",
+      "Shipment_Date__c": "2026-11-18",
+      "Shipment_Status__c": "In Transit"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment003" },
+      "Name": "Shipment 003",
+      "Tracking_Number__c": "USP94031003",
+      "Carrier__c": "USPS",
+      "Shipment_Date__c": "2026-10-12",
+      "Delivery_Date__c": "2026-10-16",
+      "Shipment_Status__c": "Delivered"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment004" },
+      "Name": "Shipment 004",
+      "Tracking_Number__c": "DHL5812004",
+      "Carrier__c": "DHL",
+      "Shipment_Date__c": "2026-11-20",
+      "Shipment_Status__c": "Delayed"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment005" },
+      "Name": "Shipment 005",
+      "Tracking_Number__c": "1Z8492A005",
+      "Carrier__c": "UPS",
+      "Shipment_Date__c": "2026-12-01",
+      "Shipment_Status__c": "Pending"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment006" },
+      "Name": "Shipment 006",
+      "Tracking_Number__c": "FDX7264006",
+      "Carrier__c": "FedEx",
+      "Shipment_Date__c": "2026-09-03",
+      "Delivery_Date__c": "2026-09-10",
+      "Shipment_Status__c": "Returned"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment007" },
+      "Name": "Shipment 007",
+      "Tracking_Number__c": "USP94031007",
+      "Carrier__c": "USPS",
+      "Shipment_Date__c": "2026-10-25",
+      "Delivery_Date__c": "2026-10-28",
+      "Shipment_Status__c": "Delivered"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment008" },
+      "Name": "Shipment 008",
+      "Tracking_Number__c": "DHL5812008",
+      "Carrier__c": "DHL",
+      "Shipment_Date__c": "2026-08-15",
+      "Shipment_Status__c": "Cancelled"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment009" },
+      "Name": "Shipment 009",
+      "Tracking_Number__c": "1Z8492A009",
+      "Carrier__c": "UPS",
+      "Shipment_Date__c": "2026-11-27",
+      "Shipment_Status__c": "In Transit"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment010" },
+      "Name": "Shipment 010",
+      "Tracking_Number__c": "FDX7264010",
+      "Carrier__c": "FedEx",
+      "Shipment_Date__c": "2026-10-02",
+      "Delivery_Date__c": "2026-10-06",
+      "Shipment_Status__c": "Delivered"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment011" },
+      "Name": "Shipment 011",
+      "Tracking_Number__c": "USP94031011",
+      "Carrier__c": "USPS",
+      "Shipment_Date__c": "2026-11-08",
+      "Shipment_Status__c": "Delayed"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment012" },
+      "Name": "Shipment 012",
+      "Tracking_Number__c": "DHL5812012",
+      "Carrier__c": "DHL",
+      "Shipment_Date__c": "2026-12-02",
+      "Shipment_Status__c": "Pending"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment013" },
+      "Name": "Shipment 013",
+      "Tracking_Number__c": "1Z8492A013",
+      "Carrier__c": "UPS",
+      "Shipment_Date__c": "2026-07-19",
+      "Delivery_Date__c": "2026-07-24",
+      "Shipment_Status__c": "Returned"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment014" },
+      "Name": "Shipment 014",
+      "Tracking_Number__c": "FDX7264014",
+      "Carrier__c": "FedEx",
+      "Shipment_Date__c": "2026-11-11",
+      "Delivery_Date__c": "2026-11-14",
+      "Shipment_Status__c": "Delivered"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment015" },
+      "Name": "Shipment 015",
+      "Tracking_Number__c": "USP94031015",
+      "Carrier__c": "USPS",
+      "Shipment_Date__c": "2026-11-30",
+      "Shipment_Status__c": "In Transit"
+    },
+    {
+      "attributes": { "type": "Shipment__c", "referenceId": "Shipment016" },
+      "Name": "Shipment 016",
+      "Tracking_Number__c": "DHL5812016",
+      "Carrier__c": "DHL",
+      "Shipment_Date__c": "2026-09-26",
+      "Delivery_Date__c": "2026-09-30",
+      "Shipment_Status__c": "Delivered"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "sobject": "Warranty__c",
+    "files": ["Warranty.json"]
+  },
+  {
+    "sobject": "Loyalty_Member__c",
+    "files": ["LoyaltyMember.json"]
+  },
+  {
+    "sobject": "Shipment__c",
+    "files": ["Shipment.json"]
+  }
+]

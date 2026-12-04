@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject>
+    <pluralLabel>Warrantys</pluralLabel>
+    <fullName>Warranty__c</fullName>
+    <description>Your future self and others will thank you</description>
+    <nameField>
+        <label>Warranty Name</label>
+        <type>Text</type>
+    </nameField>
+    <enableHistory>true</enableHistory>
+    <enableActivities>true</enableActivities>
+    <enableSearch>true</enableSearch>
+    <enableFeeds>true</enableFeeds>
+    <enableReports>true</enableReports>
+    <enableBulkApi>true</enableBulkApi>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <sharingModel>ReadWrite</sharingModel>
+    <label>Warranty</label>
+    <deploymentStatus>Deployed</deploymentStatus>
+</CustomObject>

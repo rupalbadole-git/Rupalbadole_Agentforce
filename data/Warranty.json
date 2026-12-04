@@ -1,0 +1,157 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty001" },
+      "Name": "Warranty 001",
+      "Product_Name__c": "Smart Refrigerator",
+      "Warranty_Start_Date__c": "2026-01-01",
+      "Warranty_End_Date__c": "2028-01-01",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer001@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty002" },
+      "Name": "Warranty 002",
+      "Product_Name__c": "Washing Machine",
+      "Warranty_Start_Date__c": "2026-02-01",
+      "Warranty_End_Date__c": "2028-02-01",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer002@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty003" },
+      "Name": "Warranty 003",
+      "Product_Name__c": "Dishwasher",
+      "Warranty_Start_Date__c": "2025-05-10",
+      "Warranty_End_Date__c": "2027-05-10",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer003@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty004" },
+      "Name": "Warranty 004",
+      "Product_Name__c": "Air Conditioner",
+      "Warranty_Start_Date__c": "2024-08-15",
+      "Warranty_End_Date__c": "2026-08-15",
+      "Warranty_Status__c": "Expired",
+      "Customer_Email__c": "customer004@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty005" },
+      "Name": "Warranty 005",
+      "Product_Name__c": "Electric Range",
+      "Warranty_Start_Date__c": "2026-03-20",
+      "Warranty_End_Date__c": "2028-03-20",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer005@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty006" },
+      "Name": "Warranty 006",
+      "Product_Name__c": "Microwave Oven",
+      "Warranty_Start_Date__c": "2025-12-01",
+      "Warranty_End_Date__c": "2027-12-01",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer006@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty007" },
+      "Name": "Warranty 007",
+      "Product_Name__c": "Smart TV",
+      "Warranty_Start_Date__c": "2024-01-05",
+      "Warranty_End_Date__c": "2026-01-05",
+      "Warranty_Status__c": "Expired",
+      "Customer_Email__c": "customer007@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty008" },
+      "Name": "Warranty 008",
+      "Product_Name__c": "Clothes Dryer",
+      "Warranty_Start_Date__c": "2026-04-12",
+      "Warranty_End_Date__c": "2028-04-12",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer008@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty009" },
+      "Name": "Warranty 009",
+      "Product_Name__c": "Chest Freezer",
+      "Warranty_Start_Date__c": "2025-06-30",
+      "Warranty_End_Date__c": "2027-06-30",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer009@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty010" },
+      "Name": "Warranty 010",
+      "Product_Name__c": "Robot Vacuum",
+      "Warranty_Start_Date__c": "2026-07-07",
+      "Warranty_End_Date__c": "2028-07-07",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer010@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty011" },
+      "Name": "Warranty 011",
+      "Product_Name__c": "Water Heater",
+      "Warranty_Start_Date__c": "2023-10-11",
+      "Warranty_End_Date__c": "2025-10-11",
+      "Warranty_Status__c": "Expired",
+      "Customer_Email__c": "customer011@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty012" },
+      "Name": "Warranty 012",
+      "Product_Name__c": "Induction Cooktop",
+      "Warranty_Start_Date__c": "2026-05-16",
+      "Warranty_End_Date__c": "2028-05-16",
+      "Warranty_Status__c": "Active",
+      "Customer_Email__c": "customer012@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty013" },
+      "Name": "Warranty 013",
+      "Product_Name__c": "Air Purifier",
+      "Warranty_Start_Date__c": "2026-11-15",
+      "Warranty_End_Date__c": "2028-11-15",
+      "Warranty_Status__c": "Pending",
+      "Customer_Email__c": "customer013@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty014" },
+      "Name": "Warranty 014",
+      "Product_Name__c": "Coffee Maker",
+      "Warranty_Start_Date__c": "2026-12-01",
+      "Warranty_End_Date__c": "2028-12-01",
+      "Warranty_Status__c": "Pending",
+      "Customer_Email__c": "customer014@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty015" },
+      "Name": "Warranty 015",
+      "Product_Name__c": "Smart Oven",
+      "Warranty_Start_Date__c": "2023-07-19",
+      "Warranty_End_Date__c": "2025-07-19",
+      "Warranty_Status__c": "Expired",
+      "Customer_Email__c": "customer015@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty016" },
+      "Name": "Warranty 016",
+      "Product_Name__c": "Dehumidifier",
+      "Warranty_Start_Date__c": "2026-09-10",
+      "Warranty_End_Date__c": "2028-09-10",
+      "Warranty_Status__c": "Voided",
+      "Customer_Email__c": "customer016@example.com"
+    },
+    {
+      "attributes": { "type": "Warranty__c", "referenceId": "Warranty017" },
+      "Name": "Warranty 017",
+      "Product_Name__c": "Water Filter",
+      "Warranty_Start_Date__c": "2026-10-01",
+      "Warranty_End_Date__c": "2028-10-01",
+      "Warranty_Status__c": "Pending",
+      "Customer_Email__c": "customer017@example.com"
+    }
+  ]
+}
